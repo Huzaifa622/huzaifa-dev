@@ -61,7 +61,7 @@ export default function HackathonsSection() {
                 )}
                 {hackathon.links && hackathon.links.length > 0 && (
                   <div className="mt-1 flex flex-row flex-wrap items-start gap-2">
-                    {hackathon.links.map((link, idx) => (
+                    {(hackathon.links as readonly { title: string; href: string; icon: React.ReactNode }[]).map((link, idx) => (
                       <Link
                         href={link.href}
                         key={idx}
